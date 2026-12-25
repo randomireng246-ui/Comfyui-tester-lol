@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+outputs/
+models/
+loras/
+api*
