@@ -1,15 +1,15 @@
-# Progress — Project Colab Comfy (`next progress`)
+# Progress — Project Colab Comfy (`Comfyui-tester-lol`)
 
-Tanggal update: 25 Desember 2026
+Tanggal update: 27 Desember 2026
 
 ## Ringkasan Integrasi (Siap GitHub, 1-Cell Colab)
 1. **Entry-point 1-cell (`run.py`):**
-   - Menyatukan seluruh alur (setup → ComfyUI-Manager → Civicomfy → auto-download Anima → cek model → menu terminal `iframe`/`pinggy`) sehingga di Colab cukup **1 cell saja**.
+   - Menyatukan seluruh alur (pilih preset model → setup → ComfyUI-Manager → Civicomfy → cek model → menu terminal `iframe`/`pinggy`) sehingga di Colab cukup **1 cell saja**.
 2. **Setup & Civicomfy (`comfy_setup.py`):**
    - Menyetel `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True` untuk mengurangi fragmentasi VRAM di T4.
    - Clone/update ComfyUI, **ComfyUI-Manager**, dan **Civicomfy** (`MoonGoblinDev/Civicomfy` — Civitai + Hugging Face downloader langsung di toolbar atas ComfyUI).
    - Otomatis mengekspor `HF_TOKEN` dari Colab Secrets ke environment server agar terbaca Civicomfy.
-   - Otomatis mengunduh komponen wajib **Anima** (`qwen_3_06b_base.safetensors` & `qwen_image_vae.safetensors` dari `circlestone-labs/Anima`) saat instalasi.
+   - Tabel pilihan model tambahan interaktif (`1`: tanpa tambahan, `2`: Anima support, `3`: Wan 2.2 TI2V-5B, `4`: keduanya) dengan pengecekan otomatis agar preset yang sudah terpasang tidak diunduh ulang.
    - Symlink `output` dan `user/default/workflows` ke Google Drive (`/content/drive/MyDrive/project_colab_comfy`).
 3. **Downloader (`downloader.py`):**
    - Mendukung **Civitai** (`tqdm` live progress bar, auto baca `CIVITAI_API_KEY`) dan **Hugging Face** (`hf_hub_download`, auto baca `HF_TOKEN`).
@@ -33,7 +33,7 @@ Tanggal update: 25 Desember 2026
 - ComfyUI & Civicomfy tidak punya login bawaan. Jika memakai mode **Pinggy** (link publik), **jangan** gunakan API key Civitai yang memiliki izin *spend Buzz* — cukup izin *download models*.
 
 ## Rencana Berikutnya
-- [ ] Upload folder `next progress/` ke GitHub.
+- [x] Copy/push repo ke GitHub (`randomireng246-ui/Comfyui-tester-lol`).
 - [ ] Uji end-to-end 1-cell runner (`run.py`) di Google Colab T4.
 - [ ] Uji download checkpoint Anima langsung lewat tombol **Civicomfy** di toolbar atas ComfyUI.
 - [ ] Uji workflow **Anima** (3 node loader) dan **Wan 2.2 TI2V-5B** di resolusi kecil.

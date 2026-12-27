@@ -38,7 +38,7 @@ Di Google Colab, buka ikon **kunci (Secrets)** di kiri lalu tambahkan (dan nyala
 Pilih **Runtime → Change runtime type → T4 GPU**, lalu paste dan jalankan **1 cell ini saja**:
 
 ```python
-REPO_URL = "https://github.com/randomnora098-ctrl/comfytester.git"
+REPO_URL = "https://github.com/randomireng246-ui/Comfyui-tester-lol.git"
 REPO_DIR = "/content/comfy_scripts"
 
 !rm -rf {REPO_DIR}
