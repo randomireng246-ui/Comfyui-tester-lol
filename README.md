@@ -61,7 +61,3 @@ Tambahkan di menu **Secrets** Colab dan nyalakan akses notebook:
 - `models_check.py` — cek file model yang sudah terpasang
 - `launcher.py` — jalankan server (`--lowvram`) dan buka via iframe atau Pinggy
 - `PROGRESS.md` — catatan progres
-
-## Catatan
-
-ComfyUI dan Civicomfy tidak pakai login bawaan. Kalau pakai link publik dari Pinggy, pakai API key Civitai yang izinnya **download models** saja (tanpa izin spend Buzz).
